@@ -1,8 +1,8 @@
 [TF2]
 # Path to the TF2 binary
-TF2Path = 'C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf_win64.exe'
+TF2Path = 'G:\Steam\steamapps\common\Team Fortress 2\tf_win64.exe'
 # Path to the TF2 console log output (con_logfile)
-ConLogPath = 'C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\console.log'
+ConLogPath = 'G:\Steam\steamapps\common\Team Fortress 2\tf\console.log'
 # The port for TF2 to start its RCON server on
 TF2Port = 27015
 # Maximum authorization attempts for TF2 RCON before quitting

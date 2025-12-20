@@ -27,7 +27,7 @@ const defaultConfig = {
         TF2LaunchArguments: "-novid\n-nojoy\n-nosteamcontroller\n-nohltv\n-particles 1\n-precachefontchars\n"
     }, VLC: {
         VLCPath: "C:\\Program Files\\VideoLAN\\VLC\\vlc.exe",
-        PlaylistPath: "E:\\Hella Gud Christmas Playlist\\christmas.m3u",
+        PlaylistPath: "E:\\Hella Gud Christmas Playlist\\christmas.m3u8",
         VLCPort: 9090
     }, Other: {RefreshMilliseconds: 400}
 }
@@ -43,7 +43,6 @@ let TF2Args;
 let VLCArgs;
 let VLCWasPaused = false;
 let isAlltalkEnabled = false;
-
 function loadConfig() {
     let failedRead = false;
     let TOMLObj;
@@ -392,6 +391,7 @@ function timer() {
  positions whenever multithreading is enabled, multithreading can't be disabled instantly so we cannot work around it.
  therefore, the output of this function is just a guesstimate, as writing a proper tokenizer and parser for the output
  would probably take me weeks.
+ Also sometimes it will fail to return all of the correct lines alltogether.
  If you're reading this Valve, please fire whoever decided that console output should be threaded.
 
  This function will not properly return the cvar value of any cvar with " in its value because of the above.

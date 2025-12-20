@@ -36,3 +36,7 @@ You can bind these TF2 commands to keys or just type them into the console to co
 - VLCNEXT
 - VLCPLAY
 - VLCINFO
+
+
+VLC HTTP reference
+https://github.com/videolan/vlc/blob/master/share/lua/http/requests/README.txt
