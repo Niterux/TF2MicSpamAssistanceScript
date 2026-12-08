@@ -31,8 +31,11 @@ This script works by using client RCON and reading the game console as well as i
 - I recommend using VLC's built in filters to apply range compression to the audio, low audio volumes sound very bad with Steam's voice, also using the equalizer could probably mitigate compression artifacts, by default Steam's settings makes voices decode at 24khz so if someone would know how to mitigate that a bit with a filter that would be nice to know of.
 
 - Recommended Steam console commands for improving voice quality, open the Steam console by running `steam://open/console`
+
 @voice_minabs 0.01 (stops voice from cutting off when too quiet)
+
 voice_quality 10
+
 voice_silk_bitrate 100000
 
 ### Binds
