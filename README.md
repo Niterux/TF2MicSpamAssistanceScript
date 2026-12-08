@@ -18,7 +18,7 @@ This script works by using client RCON and reading the game console as well as i
 
 - Running `deno install` command in the script directory will install the needed NPM dependencies
 
-- Use VB-CABLE to pipe audio to TF2
+- Use HiFi-Cable by VB-CABLE to pipe audio to TF2
 
 - Demo support will be enabled for all servers in TF2
 
@@ -28,7 +28,12 @@ This script works by using client RCON and reading the game console as well as i
 
 - I have used Mp3tag to set artist and title metadata
 
-- I recommend using VLC's built in filters to apply range compression to the audio, low audio volumes sound very bad with Steam's voice, also using the equalizer can mitigate compression artifacts
+- I recommend using VLC's built in filters to apply range compression to the audio, low audio volumes sound very bad with Steam's voice, also using the equalizer could probably mitigate compression artifacts, by default Steam's settings makes voices decode at 24khz so if someone would know how to mitigate that a bit with a filter that would be nice to know of.
+
+- Recommended Steam console commands for improving voice quality, open the Steam console by running `steam://open/console`
+@voice_minabs 0.01 (stops voice from cutting off when too quiet)
+voice_quality 10
+voice_silk_bitrate 100000
 
 ### Binds
 You can bind these TF2 commands to keys or just type them into the console to control VLC from within TF2:
