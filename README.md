@@ -34,7 +34,7 @@ This script works by using client RCON and reading the game console as well as i
 
 @voice_minabs 0.01 (confirmed: This stops your voice record from cutting out when the volume gets too quiet, this value is non linear so 0.01 does not allow audio 15 times quieter than the default of 0.15)
 
-voice_quality 10 (unconfirmed: speculation based on Steam using libopus for encoding, libopus' max quality encode is 10 so this is set to 10 to hopefully control the libopus encode quality)
+~~voice_quality 10 (unconfirmed: speculation based on Steam using libopus for encoding, libopus' max quality encode is 10 so this is set to 10 to hopefully control the libopus encode quality)~~ This seems to control what codec Steam voice initializes, OPUS, OPUS PLC, and SILK have been discovered. More research needed.
 
 voice_silk_bitrate 100000 (unconfirmed: it seems like this controls an older, no longer used voice encoding codec known as "silk". I increase this value when I micspam to hopefully help the quality anyways.)
 
