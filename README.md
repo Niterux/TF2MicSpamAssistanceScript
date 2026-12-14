@@ -32,7 +32,7 @@ This script works by using client RCON and reading the game console as well as i
 
 - Recommended Steam console commands for improving voice quality, open the Steam console by running `steam://open/console`
 
-@voice_minabs 0.01 (confirmed: This stops your voice record from cutting out when the volume gets too quiet)
+@voice_minabs 0.01 (confirmed: This stops your voice record from cutting out when the volume gets too quiet, this value is non linear so 0.01 does not allow audio 15 times quieter than the default of 0.15)
 
 voice_quality 10 (unconfirmed: speculation based on Steam using libopus for encoding, libopus' max quality encode is 10 so this is set to 10 to hopefully control the libopus encode quality)
 
