@@ -36,7 +36,8 @@ This script works by using client RCON and reading the game console as well as i
 
 ~~voice_quality 10 (unconfirmed: speculation based on Steam using libopus for encoding, libopus' max quality encode is 10 so this is set to 10 to hopefully control the libopus encode quality)~~ This seems to control what codec Steam voice initializes, OPUS, OPUS PLC, and SILK have been discovered. More research needed.
 
-voice_silk_bitrate 100000 (unconfirmed: it seems like this controls an older, no longer used voice encoding codec known as "silk". I increase this value when I micspam to hopefully help the quality anyways.)
+~~voice_silk_bitrate 100000 (unconfirmed: it seems like this controls an older, no longer used voice encoding codec known as "silk". I increase this value when I micspam to hopefully help the quality anyways.)~~
+This is only for SILK encoding, SILK can be created using voice_quality 0 however SILK seems to be a bit buggy and cuts out periodically so I wouldn't recommend it. OPUS seems to be hardcoded to be 32000, though I don't entirely know what I'm doing when looking at steamclient64.dll in IDA so I could be wrong.
 
 voice_api_optimalrate 48000 (unconfirmed: this should only affect the quality of decoding voice according to the [Steam docs](https://partner.steamgames.com/doc/api/ISteamUser#GetVoiceOptimalSampleRate) but I think TF2 uses the value to set the voice encode sample rate as well when I skim over the source code)
 
